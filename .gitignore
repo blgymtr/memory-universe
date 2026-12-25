@@ -1,0 +1,5 @@
+# Kişisel: karar kayıtları, ayar ve ölçümler depoya girmez
+/veri/
+/ayar.json
+node_modules/
+*.log

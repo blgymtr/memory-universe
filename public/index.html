@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hafıza Evreni</title>
+<link rel="icon" href="/simge.svg">
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<main id="gok">
+  <canvas id="sahne" aria-label="Notların 3B haritası" tabindex="-1"></canvas>
+  <div id="etiketler" aria-hidden="true"></div>
+</main>
+
+<aside id="sol" aria-label="Arama ve alanlar">
+  <header>
+    <img src="/simge.svg" alt="" width="26" height="26">
+    <h1>Hafıza Evreni</h1>
+    <span id="demo-isareti" hidden>Demo</span>
+  </header>
+  <div id="arama-kutusu">
+    <input id="ara" type="search" placeholder="Notlarda ara" autocomplete="off" spellcheck="false" aria-label="Notlarda ara" aria-controls="sonuclar">
+    <kbd>/</kbd>
+  </div>
+  <div id="kaydir">
+    <section id="sonuclar" hidden aria-live="polite"></section>
+    <div id="ana">
+      <section id="yeni" hidden><h2>Son gelişinden beri</h2><ul class="liste"></ul></section>
+      <section id="canlilar"><h2>Son dokunulanlar</h2><ul class="liste"></ul></section>
+      <section id="sessizler"><h2>Sessiz kalanlar</h2><ul class="liste"></ul></section>
+      <section id="olasi" hidden><h2>Olası bağlar <button id="olasi-hepsi" class="yazi"></button></h2><ul class="liste"></ul></section>
+      <section id="alanlar"><h2>Alanlar <button id="alan-hepsi" class="yazi" hidden>Hepsini göster</button></h2><ul></ul></section>
+      <section id="ayarlar">
+        <label><input type="checkbox" id="ac-oneri" checked> Olası bağları çiz</label>
+        <label id="tarihsiz-satiri" hidden><input type="checkbox" id="ac-tarihsiz" checked> <span></span></label>
+        <label id="yazilmamis-satiri" hidden><input type="checkbox" id="ac-yazilmamis" checked> <span></span></label>
+      </section>
+      <p id="sayim"></p>
+    </div>
+  </div>
+</aside>
+
+<aside id="sag" hidden aria-label="Not">
+  <header>
+    <p id="not-alan"></p>
+    <h2 id="not-ad" tabindex="-1"></h2>
+    <p id="not-tarih"></p>
+    <div id="komsuluk" role="group" aria-label="Ne kadar uzağı görünsün">
+      <button data-adim="1">Komşular</button><button data-adim="2">İki adım</button><button data-adim="0">Tüm harita</button>
+    </div>
+    <button id="kapat" aria-label="Notu kapat">×</button>
+  </header>
+  <div id="not-ic">
+    <article id="not-metin"></article>
+    <section id="not-oneri" hidden><h3>Olası bağlar</h3><ul></ul></section>
+    <section id="not-baglar" hidden><h3>Bağlı notlar</h3><ul class="liste"></ul></section>
+    <section id="not-kayitlar" hidden><h3>İş kayıtları</h3><ul></ul></section>
+    <p id="not-yol"><button class="yazi" id="yol-kopyala">Dosya yolunu kopyala</button></p>
+  </div>
+</aside>
+
+<footer id="zaman">
+  <button id="oynat" aria-label="Geçmişi oynat"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path/></svg></button>
+  <div id="zaman-yazi"><strong id="gun"></strong><span id="gun-sayi"></span></div>
+  <canvas id="cubuk" tabindex="0" role="slider" aria-label="Zaman çubuğu"></canvas>
+  <button id="bugun" class="yazi" hidden>Bugüne dön</button>
+</footer>
+<div id="ileti" role="status" hidden></div>
+<script type="module" src="/uygulama.js"></script>
+</body>
+</html>

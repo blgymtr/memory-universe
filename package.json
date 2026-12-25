@@ -1,0 +1,14 @@
+{
+  "name": "memory-universe",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "İkinci beynin yerel, zamanlı 3B haritası",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/baslat.mjs",
+    "demo": "node src/baslat.mjs --demo",
+    "test": "node --test"
+  }
+}
