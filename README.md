@@ -5,9 +5,9 @@
 A local 3D map of your Markdown notes. Notes are stars, `[[links]]` are lines, folders and projects are galaxies.
 Each galaxy grows like tree rings: the oldest note sits in the middle, newer ones on the outer rings. Drag the time bar and the whole map rewinds.
 
-[![Preview: notes appear one by one and form galaxies, then a search lights up the matching notes](docs/onizleme.gif)](docs/tanitim.mp4)
+[![Preview: notes appear one by one and form galaxies, then a search lights up the matching notes](docs/onizleme.gif)](docs/tanitim.mp4?raw=true)
 
-[Watch the 30-second video](docs/tanitim.mp4) (silent, 1080p). Everything in it is made-up demo data. The app's interface is in Turkish.
+[Download the 30-second video](docs/tanitim.mp4?raw=true) (MP4, 7.7 MB, silent, 1080p). Everything in it is made-up demo data. The app's interface is in Turkish.
 
 ## Try it
 

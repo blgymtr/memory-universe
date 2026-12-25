@@ -5,9 +5,9 @@
 İkinci beyninin yerel 3B haritası. Notlar yıldız, `[[bağlar]]` çizgi, alanlar ve projeler galaksi.
 Her galaksi ağaç kesiti gibi büyür: en eski not ortada, yenisi dış halkada. Zaman çubuğunu çekince bütün harita geri sarılır.
 
-[![Önizleme: notlar tek tek doğup galaksileri kuruyor, sonra bir arama eşleşen notları yakıyor](docs/onizleme.gif)](docs/tanitim.mp4)
+[![Önizleme: notlar tek tek doğup galaksileri kuruyor, sonra bir arama eşleşen notları yakıyor](docs/onizleme.gif)](docs/tanitim.mp4?raw=true)
 
-[30 saniyelik videoyu izle](docs/tanitim.mp4) (sessiz, 1080p). Videodaki her şey uydurma demo verisidir.
+[30 saniyelik videoyu indir](docs/tanitim.mp4?raw=true) (MP4, 7,7 MB, sessiz, 1080p). Videodaki her şey uydurma demo verisidir.
 
 ## Açmak
 
